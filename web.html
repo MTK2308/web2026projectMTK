@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Malatang Restaurant</title>
+
+    <!-- Boxicons CSS -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="web.css">
+</head>
+
+<body>
+
+    <h3>My Malatang Shop</h3>
+    <button id="chooseBtn" class="choose-btn">
+        🥢 Choose Ingredients
+    </button>
+    <!-- Alert Box-->
+
+    <div class="instruction-modal" id="instructionModal">
+        <div class="modalContent">
+            <h2 class="alerttitle">How to pick ingredients</h2>
+            <p>1. Move yoour chopsticks over your favorite ingredient.</p>
+            <p>The Chopsticks will automatically grab it.</p>
+            <p>Move to your Malatang bowl.</p>
+            <p>Click the bowl to drop the ingredient</p>
+
+            <button id="continueBtn">Let's Start! 🍜</button>
+        </div>
+    </div>
+
+    <main class="game-container">
+        <section>
+            <!-- Ingredient Section-->
+            <div class="ingredients">
+                <button class="ingredient" data-name="beef" data-weight="100">
+                    <span>🥩</span>
+                    <p>Beef</p>
+                    <small>100g</small>
+
+                </button>
+
+                <button class="ingredient" data-name="Cabbage" data-weight="50">
+                    <span>🥬</span>
+                    <p>Cabbage</p>
+                    <small>50g</small>
+                </button>
+
+                <button class="ingredient" data-name="Mushroom" data-weight="40">
+                    <span>🍄</span>
+                    <p>Mushroom</p>
+                    <small>40g</small>
+                </button>
+
+                <button class="ingredient" data-name="Tofu" data-weight="50">
+                    <span>🧊</span>
+                    <p>Tofu</p>
+                    <small>50g</small>
+                </button>
+
+                <button class="ingredient" data-name="Fish Ball" data-weight="60">
+                    <span>🍡</span>
+                    <p>Fish Ball</p>
+                    <small>60g</small>
+                </button>
+
+                <button class="ingredient" data-name="Noodles" data-weight="80">
+                    <span>🍜</span>
+                    <p>Noodles</p>
+                    <small>80g</small>
+                </button>
+                <button class="ingredient" data-name="Lamb" data-weight="100">
+                    <span>🍖</span>
+                    <p>Lamb</p>
+                    <small>100g</small>
+                </button>
+
+                <button class="ingredient" data-name="Bok Choy" data-weight="50">
+                    <span>🥬</span>
+                    <p>Bok Choy</p>
+                    <small>50g</small>
+                </button>
+
+                <button class="ingredient" data-name="Prawn" data-weight="40">
+                    <span>🍤</span>
+                    <p>Prawn</p>
+                    <small>40g</small>
+                </button>
+
+                <button class="ingredient" data-name="Fried Tofu" data-weight="60">
+                    <span>🟨</span>
+                    <p>Fried Tofu</p>
+                    <small>60g</small>
+                </button>
+
+                <button class="ingredient" data-name="Crab Stick" data-weight="40">
+                    <span>🦀</span>
+                    <p>Crab Stick</p>
+                    <small>40g</small>
+                </button>
+
+                <button class="ingredient" data-name="Rice Cake" data-weight="70">
+                    <span>🍥</span>
+                    <p>Rice Cake</p>
+                    <small>70g</small>
+                </button>
+
+                <button class="ingredient" data-name="Mandu" data-weight="80">
+                    <span>🥟</span>
+                    <p>Mandu</p>
+                    <small>80g</small>
+                </button>
+
+                <button class="ingredient" data-name="Instant Noodles" data-weight="100">
+                    <span>🍝</span>
+                    <p>Instant Noodles</p>
+                    <small>100g</small>
+                </button>
+
+                <button class="ingredient" data-name="Potato" data-weight="60">
+                    <span>🥔</span>
+                    <p>Potato</p>
+                    <small>60g</small>
+                </button>
+
+                <button class="ingredient" data-name="Broccoli" data-weight="50">
+                    <span>🥦</span>
+                    <p>Broccoli</p>
+                    <small>50g</small>
+                </button>
+
+                <button class="ingredient" data-name="Corn" data-weight="50">
+                    <span>🌽</span>
+                    <p>Corn</p>
+                    <small>50g</small>
+                </button>
+                <button class="ingredient" data-name="Bacon" data-weight="50">
+                    <span>🥓</span>
+                    <p>Bacon</p>
+                    <small>50g</small>
+                </button>
+            </div>
+        </section>
+
+        <!--Bowl Section-->
+
+        <section>
+            <h3>Your MalaTang Bowl is here</h3>
+            <div class="bowl-area">
+                <div class="bowl-contents" id="bowlContents">
+                    <span class="empty-text">
+                        Empty Bowl
+                    </span>
+                </div>
+            </div>
+
+            <div class="chopsticks" id="chopsticks" aria-hidden="true">
+                <div class="stick stick-one"></div>
+                <div class="stick stick-two"></div>
+                <span id="heldIngredient"></span>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="web.js"></script>
+</body>
+
+</html>
