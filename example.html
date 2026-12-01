@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Malatang Shop</title>
+  <link rel="stylesheet" href="example.css">
+</head>
+
+<body>
+
+<header>
+  <h1>🍜 My Malatang Shop</h1>
+  <p>Create your own delicious Malatang bowl!</p>
+</header>
+
+<main class="game-container">
+
+  <!-- INGREDIENT SECTION -->
+  <section class="ingredient-section">
+
+    <h2>🥬 Choose Your Ingredients</h2>
+    <p class="hint">
+      Move your chopsticks over an ingredient and click to pick it up.
+    </p>
+
+    <div class="ingredients">
+
+      <button class="ingredient" data-name="Beef" data-weight="100">
+        <span>🥩</span><p>Beef</p><small>100g</small>
+      </button>
+
+      <button class="ingredient" data-name="Cabbage" data-weight="50">
+        <span>🥬</span><p>Cabbage</p><small>50g</small>
+      </button>
+
+      <button class="ingredient" data-name="Mushroom" data-weight="40">
+        <span>🍄</span><p>Mushroom</p><small>40g</small>
+      </button>
+
+      <button class="ingredient" data-name="Tofu" data-weight="50">
+        <span>🧊</span><p>Tofu</p><small>50g</small>
+      </button>
+
+      <button class="ingredient" data-name="Fish Ball" data-weight="60">
+        <span>🍡</span><p>Fish Ball</p><small>60g</small>
+      </button>
+
+      <button class="ingredient" data-name="Noodles" data-weight="80">
+        <span>🍜</span><p>Noodles</p><small>80g</small>
+      </button>
+
+      <button class="ingredient" data-name="Lamb" data-weight="100">
+        <span>🍖</span><p>Lamb</p><small>100g</small>
+      </button>
+
+      <button class="ingredient" data-name="Bok Choy" data-weight="50">
+        <span>🥗</span><p>Bok Choy</p><small>50g</small>
+      </button>
+
+      <button class="ingredient" data-name="Enoki Mushroom" data-weight="40">
+        <span>🍄</span><p>Enoki Mushroom</p><small>40g</small>
+      </button>
+
+      <button class="ingredient" data-name="Fried Tofu" data-weight="60">
+        <span>🟨</span><p>Fried Tofu</p><small>60g</small>
+      </button>
+
+      <button class="ingredient" data-name="Crab Stick" data-weight="40">
+        <span>🦀</span><p>Crab Stick</p><small>40g</small>
+      </button>
+
+      <button class="ingredient" data-name="Rice Cake" data-weight="70">
+        <span>🍥</span><p>Rice Cake</p><small>70g</small>
+      </button>
+
+      <button class="ingredient" data-name="Glass Noodles" data-weight="80">
+        <span>🍜</span><p>Glass Noodles</p><small>80g</small>
+      </button>
+
+      <button class="ingredient" data-name="Potato" data-weight="60">
+        <span>🥔</span><p>Potato</p><small>60g</small>
+      </button>
+
+      <button class="ingredient" data-name="Broccoli" data-weight="50">
+        <span>🥦</span><p>Broccoli</p><small>50g</small>
+      </button>
+
+      <button class="ingredient" data-name="Corn" data-weight="50">
+        <span>🌽</span><p>Corn</p><small>50g</small>
+      </button>
+
+    </div>
+
+    <button id="chooseBtn" class="main-btn">
+      🥢 Choose Ingredients
+    </button>
+
+  </section>
+
+
+  <!-- BOWL AND RECEIPT SECTION -->
+  <section class="bowl-section">
+
+    <h2>🍲 Your Malatang Bowl</h2>
+
+    <p class="hint">
+      Click the bowl to drop your ingredient.
+      Double-click to remove chopsticks.
+    </p>
+
+    <div class="bowl-area" id="bowl">
+
+      <div class="bowl-contents" id="bowlContents">
+        <span class="empty-text">Empty Bowl</span>
+      </div>
+
+    </div>
+
+
+    <!-- ORDER SUMMARY -->
+    <div class="order-summary">
+
+      <h3>🧾 Your Order</h3>
+
+      <div id="orderList">
+        No ingredients selected yet.
+      </div>
+
+      <div class="summary">
+        <p>
+          Total Weight:
+          <strong id="totalWeight">0g</strong>
+        </p>
+
+        <p>
+          Total Price:
+          <strong id="totalPrice">₩6,000</strong>
+        </p>
+      </div>
+
+      <button id="removeLast" class="secondary-btn">
+        Remove Last
+      </button>
+
+      <button id="checkoutBtn" class="main-btn">
+        Checkout
+      </button>
+
+      <button id="resetBtn" class="reset-btn">
+        Reset Game
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- CHOPSTICKS -->
+  <div class="chopsticks" id="chopsticks">
+
+    <div class="stick stick-one"></div>
+    <div class="stick stick-two"></div>
+
+    <span id="heldIngredient"></span>
+
+  </div>
+
+
+  <p id="message" class="message">
+    Welcome! Make your own Malatang bowl! 🍜
+  </p>
+
+</main>
+
+
+<!-- PAYMENT SLIP MODAL -->
+<div class="receipt-modal" id="receiptModal">
+
+  <div class="payment-slip">
+
+    <div class="receipt-header">
+      <h2>🍜 MY MALATANG SHOP</h2>
+      <p>Thank you for dining with us!</p>
+      <p>Official Payment Receipt</p>
+    </div>
+
+    <div class="receipt-divider"></div>
+
+    <div class="receipt-information">
+      <p>Receipt No. <strong id="receiptNumber"></strong></p>
+      <p>Date: <strong id="receiptDate"></strong></p>
+      <p>Order Type: <strong>Dine In</strong></p>
+    </div>
+
+    <div class="receipt-divider"></div>
+
+    <h3>ORDER DETAILS</h3>
+
+    <div class="receipt-table">
+
+      <div class="receipt-table-header">
+        <span>Item</span>
+        <span>Qty</span>
+        <span>Weight</span>
+      </div>
+
+      <div id="receiptItems"></div>
+
+    </div>
+
+    <div class="receipt-divider"></div>
+
+    <div class="payment-details">
+
+      <p>
+        Total Weight:
+        <strong id="receiptWeight"></strong>
+      </p>
+
+      <p>
+        Price per 100g:
+        <strong>₩1,800</strong>
+      </p>
+
+      <p id="minimumRow">
+        Minimum Price Adjustment:
+        <strong id="minimumAdjustment"></strong>
+      </p>
+
+      <div class="grand-total">
+        <span>TOTAL AMOUNT</span>
+        <strong id="receiptTotal"></strong>
+      </div>
+
+    </div>
+
+    <div class="receipt-divider"></div>
+
+    <div class="receipt-footer">
+      <h3>THANK YOU!</h3>
+      <p>We hope you enjoyed your Malatang.</p>
+      <p>Please visit us again ❤️</p>
+    </div>
+
+    <div class="receipt-actions">
+      <button id="printBtn" class="main-btn">
+        🖨️ Print Receipt
+      </button>
+
+      <button id="closeReceiptBtn" class="secondary-btn">
+        Close
+      </button>
+    </div>
+
+  </div>
+
+</div>
+
+
+<script src="example.js"></script>
+
+</body>
+</html>
