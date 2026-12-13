@@ -1,0 +1,35 @@
+
+{
+  "projectName": "BANDSCAPE",
+  "description": "Korean Band and Music Festival Website",
+  "version": "1.0",
+  "bands": [
+    {
+      "id": 1,
+      "name": "DAY6",
+      "genre": "Korean Band"
+    },
+    {
+      "id": 2,
+      "name": "N.Flying",
+      "genre": "Korean Band"
+    },
+    {
+      "id": 3,
+      "name": "LUCY",
+      "genre": "Korean Band"
+    }
+  ],
+  "festivals": [
+    {
+      "id": 1,
+      "name": "Grand Mint Festival",
+      "year": 2026
+    },
+    {
+      "id": 2,
+      "name": "Pentaport Rock Festival",
+      "year": 2026
+    }
+  ]
+}
