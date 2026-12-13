@@ -1,0 +1,24 @@
+
+{
+  "name": "web2026projectmtk",
+  "version": "1.0.0",
+  "description": "BANDSCAPE - Korean Band and Festival Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "band",
+    "festival",
+    "korean-music"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.0",
+    "express": "^5.0.0",
+    "express-session": "^1.18.0"
+  }
+}
+
